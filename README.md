@@ -1,4 +1,4 @@
-# Flask Hello World
+# Flask templates demo
 
 A minimal Flask project that demos basic templates.
 
